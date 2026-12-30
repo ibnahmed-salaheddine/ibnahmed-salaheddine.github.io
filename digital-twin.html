@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Digital twin of a motor, Salaheddine Ibnahmed</title>
+<meta name="description" content="Asynchronous motor controlled by a Siemens S7-1500 PLC and reproduced in 3D in real time with Node-RED, MQTT, Grafana and Unity.">
+<meta name="theme-color" content="#1233a8">
+<meta property="og:title" content="Digital twin of a motor, Salaheddine Ibnahmed">
+<meta property="og:description" content="Asynchronous motor controlled by a Siemens S7-1500 PLC and reproduced in 3D in real time with Node-RED, MQTT, Grafana and Unity.">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&amp;display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="saut" href="#content">Skip to content</a>
+<header class="tete">
+  <a class="nom" href="index.html">Salaheddine Ibnahmed</a>
+  <nav aria-label="Main navigation"><a href="index.html#projects">Projects</a><a href="index.html#background">Background</a><a href="index.html#contact">Contact</a></nav>
+</header>
+<main id="content">
+<div class="ouverture"><h1>Digital twin of a motor</h1><p class="intro">Control a motor from its 3D copy, and see what the PLC does in return.</p><p class="outils">Individual project, Industry of the Future module, EMSI Casablanca. TIA Portal V20, <span class="insecable">S7-1500</span>, PLCSIM Advanced, Node-RED, Mosquitto, InfluxDB, Grafana, Unity 6.</p><div class="scene" data-moteur><img class="fixe" src="images/motor.webp" width="1400" height="900" alt=""><canvas role="img" aria-label="Asynchronous motor in 3D. Drag it to turn it."></canvas></div>
+    <div class="reglage"><label for="ouvrir">Open the motor</label><input id="ouvrir" type="range" min="0" max="100" value="0" data-ouverture></div>
+    <div class="reglage"><div class="pupitre" data-pupitre>
+      <p class="mesure"><span data-mesure>0</span><small>simulated speed</small></p>
+      <div class="touches" role="group" aria-label="Control the motor">
+        <button type="button" data-vitesse="0" aria-pressed="true">Stop</button>
+        <button type="button" data-vitesse="100" aria-pressed="false">100</button>
+        <button type="button" data-vitesse="300" aria-pressed="false">300</button>
+        <button type="button" data-vitesse="600" aria-pressed="false">600</button>
+        <button type="button" data-urgence aria-pressed="false"><span>Emergency stop</span></button>
+      </div>
+      <p class="message" data-message aria-live="polite"></p>
+    </div></div></div><div class="article"><section class="large"><h2>The path of a command</h2><div><p>Choose a speed above: the command goes through these five steps.</p>
+      <ol class="circuit" data-circuit><li><b>Unity</b>The button is pressed in the 3D scene.</li><li><b>MQTT</b>The message goes through the Mosquitto server.</li><li><b>Node-RED</b>It is translated for the PLC.</li><li><b><span class="insecable">S7-1500</span></b>The program controls the motor.</li><li><b>Feedback</b>The status goes back to Unity and Grafana.</li></ol></div></section><section><h2>The problem</h2><div><p>Testing a command on a real machine can stop or damage it. With a digital twin, you first try it on a copy that behaves the same way.</p></div></section><section><h2>The PLC program</h2><div><p>The program is written in Ladder. It handles start, stop, speed changes and the emergency stop. Speed, voltage and current are grouped in one data block, which Node-RED reads continuously.</p></div></section><section><h2>Supervision</h2><div><p>The measurements are stored in InfluxDB and displayed in Grafana. Unity receives the speed through MQTT and turns the rotor to match.</p></div></section><section><h2>Limits</h2><div><p>The PLC is simulated with PLCSIM Advanced. The next step would be to connect a real <span class="insecable">S7-1500</span>, then add predictive maintenance. The motor on this page was redrawn for the web: it is not the original Unity scene.</p></div></section></div><p class="voisin">Next project: <a href="mixing-station.html">Dosing and mixing station</a></p>
+</main>
+<script type="module" src="js/controls.js"></script>
+<script type="module" src="js/circuit.js"></script>
+</body>
+</html>

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dosing and mixing station, Salaheddine Ibnahmed</title>
+<meta name="description" content="Automated dosing and mixing station, designed in TIA Portal during an internship at Coca-Cola in Nouaceur.">
+<meta name="theme-color" content="#1233a8">
+<meta property="og:title" content="Dosing and mixing station, Salaheddine Ibnahmed">
+<meta property="og:description" content="Automated dosing and mixing station, designed in TIA Portal during an internship at Coca-Cola in Nouaceur.">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&amp;display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="saut" href="#content">Skip to content</a>
+<header class="tete">
+  <a class="nom" href="index.html">Salaheddine Ibnahmed</a>
+  <nav aria-label="Main navigation"><a href="index.html#projects">Projects</a><a href="index.html#background">Background</a><a href="index.html#contact">Contact</a></nav>
+</header>
+<main id="content">
+<div class="ouverture"><h1>Dosing and mixing station</h1><p class="intro">Dose three products, mix, drain, start again. And stop everything at the first fault.</p><p class="outils">Individual project during my internship at Coca-Cola (ECCBC, COBOMI plant in Nouaceur), July to August 2026. TIA Portal, CPU <span class="insecable">315-2 PN/DP</span>, TP700 Comfort panel.</p><div class="station" data-malaxeur>
+      <svg viewBox="0 0 600 640" role="img" aria-label="Mixing station: three silos feed a tank with a mixer and a drain valve.">
+        <g>
+          <clipPath id="s1"><path d="M38 34h104v96l-40 52h-24l-40-52z"/></clipPath>
+          <g clip-path="url(#s1)" data-silo1><rect class="l1" x="38" y="62" width="104" height="122" fill="#ff7a2e"/></g>
+          <path class="cuve" d="M38 34h104v96l-40 52h-24l-40-52z"/><text x="90" y="24">Ingredient 1</text>
+          <g class="l1" data-ligne="1"><path class="tuyau" d="M90 184V262H212V352"/><path class="flux" d="M90 184V262H212V352"/>
+          <path class="vanne" d="M77 196h26l-26 26h26z"/><circle class="vanne" cx="150" cy="262" r="14"/></g></g>
+        <g>
+          <clipPath id="s2"><path d="M248 34h104v96l-40 52h-24l-40-52z"/></clipPath>
+          <g clip-path="url(#s2)"><rect class="l2" x="248" y="62" width="104" height="122" fill="#ffd24a"/></g>
+          <path class="cuve" d="M248 34h104v96l-40 52h-24l-40-52z"/><text x="300" y="24">Ingredient 2</text>
+          <g class="l2" data-ligne="2"><path class="tuyau" d="M300 184V236H252V352"/><path class="flux" d="M300 184V236H252V352"/>
+          <path class="vanne" d="M287 196h26l-26 26h26z"/><circle class="vanne" cx="252" cy="286" r="14"/></g></g>
+        <g>
+          <clipPath id="s3"><path d="M458 34h104v96l-40 52h-24l-40-52z"/></clipPath>
+          <g clip-path="url(#s3)"><rect class="l3" x="458" y="62" width="104" height="122" fill="#8fd0ff"/></g>
+          <path class="cuve" d="M458 34h104v96l-40 52h-24l-40-52z"/><text x="510" y="24">Water</text>
+          <g class="l3" data-ligne="3"><path class="tuyau" d="M510 184V262H388V352"/><path class="flux" d="M510 184V262H388V352"/>
+          <path class="vanne" d="M497 196h26l-26 26h26z"/><circle class="vanne" cx="450" cy="262" r="14"/></g></g>
+        <clipPath id="cuve"><path d="M170 345h260v136l-104 74h-52l-104-74z"/></clipPath>
+        <g clip-path="url(#cuve)"><rect data-couche x="170" y="556" width="260" height="0" fill="#ff7a2e"/><rect data-couche x="170" y="556" width="260" height="0" fill="#ffd24a"/><rect data-couche x="170" y="556" width="260" height="0" fill="#8fd0ff"/><rect data-melange x="170" y="556" width="260" height="0" fill="#f0a07a" opacity="0"/></g>
+        <path class="cuve" d="M170 345h260v136l-104 74h-52l-104-74z"/>
+        <g class="helice" data-helice><path d="M300 330V480" stroke="#fff" stroke-width="7"/><path class="pale" d="M238 466q31-10 62 14q31 24 62 14v-20q-31 10-62-14q-31-24-62-14z" fill="#fff"/><rect class="carter vanne" x="278" y="272" width="44" height="62" rx="5"/></g>
+        <g class="l5" data-ligne="5"><path class="tuyau" d="M300 557V638"/><path class="flux" d="M300 557V638"/><path class="vanne" d="M287 580h26l-26 26h26z"/></g>
+      </svg>
+      <div>
+        <p class="etat" data-etat aria-live="polite">Waiting</p>
+        <ol class="pas"><li data-pas aria-current="step">Waiting</li><li data-pas>Dosing ingredient 1</li><li data-pas>Dosing ingredient 2</li><li data-pas>Dosing water</li><li data-pas>Mixing</li><li data-pas>Draining</li></ol>
+        <dl class="compteurs"><div><dt>Tank (L)</dt><dd data-niveau>0</dd></div><div><dt>Mixing (s)</dt><dd data-reste>0</dd></div><div><dt>Cycles</dt><dd data-cycles>0</dd></div></dl>
+        <div class="touches" role="group" aria-label="Control the station"><button type="button" data-action="marche">Start</button><button type="button" data-action="arret">Stop</button><button type="button" class="danger" data-action="vider">Empty silo 1</button><button type="button" data-action="acquitter">Acknowledge alarm</button></div>
+      </div>
+    </div></div><div class="article"><section><h2>What the station does</h2><div><p>The operator sets the doses, the mixing time and the number of cycles. The program then runs the steps in order and stops when it reaches the number of cycles.</p><p>In manual mode, each valve, pump or motor is controlled separately for tests and maintenance. The mode cannot be changed during a cycle.</p></div></section><section><h2>The program</h2><div><div class="defile"><table><thead><tr><th scope="col">Block</th><th scope="col">Role</th></tr></thead><tbody>
+      <tr><th scope="row">OB100</th><td>Puts the station in a safe state at power-up</td></tr>
+      <tr><th scope="row">FB_Mode</th><td>Selects automatic or manual mode</td></tr>
+      <tr><th scope="row">FB_Automatique</th><td>Runs dosing, mixing and draining in order</td></tr>
+      <tr><th scope="row">FB_Manuel</th><td>Controls each actuator separately</td></tr>
+      <tr><th scope="row">FB_Alarme</th><td>Detects and latches faults, then waits for the acknowledgement</td></tr>
+      <tr><th scope="row">DB_Global</th><td>Holds all the program data</td></tr></tbody></table></div></div></section><section><h2>What the tests fixed</h2><div><ul><li>The Stop button did not cancel the Start command correctly.</li><li>The reset button triggered the emergency stop instead of clearing it.</li><li>A fault did not stop every output. One enable condition now blocks them all.</li></ul></div></section><section><h2>The real line</h2><div><p>I also followed the plant's can line, from filling to robotic palletising. I found the same principles there on a larger scale: separate modes, centralised data and latched alarms.</p></div></section></div><p class="voisin">Next project: <a href="scada.html">Power grid supervision</a></p>
+</main>
+<script type="module" src="js/mixer.js"></script>
+</body>
+</html>

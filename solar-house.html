@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Off-grid solar house in Azilal, Salaheddine Ibnahmed</title>
+<meta name="description" content="Sizing and simulation of an off-grid photovoltaic system in the High Atlas, with MATLAB/Simulink, PVsyst and SketchUp.">
+<meta name="theme-color" content="#1233a8">
+<meta property="og:title" content="Off-grid solar house in Azilal, Salaheddine Ibnahmed">
+<meta property="og:description" content="Sizing and simulation of an off-grid photovoltaic system in the High Atlas, with MATLAB/Simulink, PVsyst and SketchUp.">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&amp;display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="saut" href="#content">Skip to content</a>
+<header class="tete">
+  <a class="nom" href="index.html">Salaheddine Ibnahmed</a>
+  <nav aria-label="Main navigation"><a href="index.html#projects">Projects</a><a href="index.html#background">Background</a><a href="index.html#contact">Contact</a></nav>
+</header>
+<main id="content">
+<div class="ouverture"><h1>Off-grid solar house in Azilal</h1><p class="intro">On 21 December, the sun is at its lowest. Change the time: no shadow touches the panels.</p><p class="outils">Individual project, Renewable Energy module, EMSI Casablanca. MATLAB/Simulink, PVsyst, PVGIS, SketchUp.</p><div data-solaire><div class="scene"><img class="fixe" src="images/house.webp" width="1600" height="1100" alt=""><canvas role="img" aria-label="House in 3D with the shadows of 21 December. Drag it to turn it."></canvas></div>
+    <div class="reglage"><label for="heure">Time (UTC) <b data-heure>12:00</b></label><input id="heure" type="range" min="9" max="15" step="0.25" value="12"><p>Sun height: <b data-hauteur>34.3°</b></p></div></div></div><div class="article"><section><h2>The need</h2><div><p>The house uses 1,460 Wh per day, with a peak of 576 W. The system must last two days without sun and work in December, with no grid.</p></div></section><section><h2>The chosen system</h2><div><ul><li>Three 255 Wp panels, tilted at 45° and facing south to favour winter</li><li>One 48 V, 100 Ah LiFePO4 battery</li><li>A converter that continuously looks for the maximum power (MPPT)</li><li>A 1,000 W inverter</li></ul></div></section><section><h2>Getting the most from the panels</h2><div><p>With a fixed setting calculated in theory, the panels give about 625 W in the simulation. With MPPT control, they reach about 765 W, which is their maximum.</p><figure><img src="images/solar-simulink.png" width="1717" height="714" loading="lazy" alt="Simulink model: panels, converter, battery and MPPT control."><figcaption>The Simulink model and its control block.</figcaption></figure></div></section><section><h2>The results</h2><div><div class="defile"><table><thead><tr><th scope="col">Question</th><th scope="col">Result</th><th scope="col">Checked with</th></tr></thead><tbody><tr><th scope="row">Are the needs covered?</th><td>100% over a typical year</td><td>PVsyst</td></tr><tr><th scope="row">With the weather from 2005 to 2023?</th><td>Battery at its low limit on 0.76% of days</td><td>PVGIS</td></tr><tr><th scope="row">After two cloudy days?</th><td>Battery at 48% at the lowest</td><td>MATLAB</td></tr></tbody></table></div>
+      <figure class="clair"><svg class="courbe" viewBox="0 0 640 340" role="img" aria-label="Total cost over 20 years in thousands of dirhams: solar reaches 50,500 dirhams, the diesel generator 175,900."><path class="grille" d="M52 306.0H612"/><text x="0" y="311.0">0</text><path class="grille" d="M52 224.9H612"/><text x="0" y="229.9">50</text><path class="grille" d="M52 143.8H612"/><text x="0" y="148.8">100</text><path class="grille" d="M52 62.7H612"/><text x="0" y="67.7">150</text><text x="44" y="332">0 yr</text><text x="184" y="332">5 yr</text><text x="324" y="332">10 yr</text><text x="464" y="332">15 yr</text><path class="a" d="M52.0 294.6L80.0 282.6L108.0 270.6L136.0 258.7L164.0 246.7L192.0 234.7L220.0 211.3L248.0 199.3L276.0 187.3L304.0 175.3L332.0 163.3L360.0 140.0L388.0 128.0L416.0 116.0L444.0 104.0L472.0 92.0L500.0 68.6L528.0 56.6L556.0 44.6L584.0 32.6L612.0 20.6"/><path class="b" d="M52.0 263.0L80.0 262.5L108.0 262.0L136.0 261.6L164.0 261.1L192.0 260.6L220.0 260.1L248.0 259.6L276.0 259.1L304.0 258.6L332.0 254.9L360.0 254.4L388.0 253.9L416.0 253.4L444.0 253.0L472.0 226.5L500.0 226.0L528.0 225.5L556.0 225.1L584.0 224.6L612.0 224.1"/><text x="430" y="52">Diesel generator</text><text x="470" y="214">Solar</text></svg><figcaption>Total cost in thousands of dirhams. Solar costs more at the start, then pays for itself after about 3 years.</figcaption></figure></div></section><section><h2>Limits</h2><div><p>This is a simulation study. On a real site, the obstacles around the house would have to be measured, and the prices confirmed. They were estimated for the Moroccan market at the end of 2026.</p></div></section></div><p class="voisin">Next project: <a href="micro-farm.html">A micro-farm that waters itself</a></p>
+</main>
+<script type="module" src="js/solar.js"></script>
+</body>
+</html>
