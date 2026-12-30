@@ -1,4 +1,4 @@
-// House in Azilal in 3D: same dimensions as the SketchUp model, real sun position on 21 December.
+// House in Azilal in 3D, as an architect's model: only the panels are dark. Same dimensions as the SketchUp model, real sun position on 21 December.
 // Axes: X to the east, Y up, Z to the south. Unit: metre.
 import * as T from "../vendor/three.module.js";
 
@@ -16,10 +16,10 @@ export function monterMaison(toile) {
   renderer.shadowMap.enabled = true;
   renderer.shadowMap.type = T.PCFShadowMap;
   renderer.toneMapping = T.NeutralToneMapping;
-  renderer.toneMappingExposure = 1.3;
+  renderer.toneMappingExposure = 1.05;
   const scene = new T.Scene(), camera = new T.PerspectiveCamera(26, 1, 1, 200);
   const mat = (c, r = 0.85, met = 0) => new T.MeshStandardMaterial({ color: c, roughness: r, metalness: met });
-  const m = { mur: mat(0xf6f1ea), toit: mat(0xe9e2d8), sol: mat(0xf2b27a), bleu: mat(0x173bc4, 0.25, 0.4), cadre: mat(0xffffff, 0.4, 0.3), eau: mat(0x2b3350), bois: mat(0x7a4a2a), feuille: mat(0x35b07f), vitre: mat(0x9cc3ff, 0.2), porte: mat(0xff5c0f) };
+  const m = { mur: mat(0xfafaf8), toit: mat(0xeceeee), sol: mat(0xe2e5e6), bleu: mat(0x10283c, 0.22, 0.45), cadre: mat(0xb9c0c4, 0.35, 0.7), eau: mat(0x9aa3a8), bois: mat(0xb7bcbd), feuille: mat(0xd3dad5), vitre: mat(0x4c5b64, 0.15, 0.2), porte: mat(0x8d979c) };
   const ajoute = (geo, mt, x, y, z, parent = scene) => {
     const o = new T.Mesh(geo, mt);
     o.position.set(x, y, z);
@@ -29,7 +29,7 @@ export function monterMaison(toile) {
   };
   const boite = (l, h, p) => new T.BoxGeometry(l, h, p);
 
-  ajoute(new T.CylinderGeometry(13, 13, 0.5, 96), m.sol, 0, -0.25, 0).castShadow = false;
+  ajoute(new T.CylinderGeometry(13, 13, 0.4, 128), m.sol, 0, -0.2, 0).castShadow = false;
   ajoute(boite(10, 3, 8), m.mur, 0, 1.5, 0);
   ajoute(boite(9.6, 0.02, 7.6), m.toit, 0, 3.01, 0);
   // Parapet: 0.5 m high, 0.2 m thick
@@ -57,19 +57,22 @@ export function monterMaison(toile) {
   ajoute(boite(2, 2.5, 2), m.mur, 6, 1.25, 0);
   ajoute(boite(2.1, 0.12, 2.1), m.porte, 6, 2.56, 0);
   for (const [x, z] of [[-10, 1], [-9.5, -6], [-3, -10.8], [5, -10.5], [10.5, -5]]) {
-    ajoute(new T.CylinderGeometry(0.16, 0.2, 1.6, 12), m.bois, x, 0.8, z);
-    ajoute(new T.IcosahedronGeometry(1.25, 2), m.feuille, x, 2.6, z);
+    ajoute(new T.CylinderGeometry(0.07, 0.09, 1.6, 12), m.bois, x, 0.8, z);
+    ajoute(new T.SphereGeometry(1.2, 48, 32), m.feuille, x, 2.6, z);
   }
 
-  scene.add(new T.HemisphereLight(0xbcd0ff, 0xd08a5a, 1.15));
-  const jour = new T.DirectionalLight(0xffffff, 3);
+  scene.add(new T.HemisphereLight(0xf3f7fa, 0xaab0b3, 1.5));
+  const jour = new T.DirectionalLight(0xffffff, 2.9);
   jour.castShadow = true;
   jour.shadow.mapSize.set(2048, 2048);
   Object.assign(jour.shadow.camera, { left: -17, right: 17, top: 17, bottom: -17, near: 1, far: 90 });
   jour.shadow.normalBias = 0.03;
   scene.add(jour);
-  const astre = new T.Mesh(new T.SphereGeometry(0.75, 32, 24), new T.MeshBasicMaterial({ color: 0xffc53d }));
-  scene.add(astre);
+  // North arrow on the ground.
+  const fleche = new T.Shape([[0, 1.1], [0.55, -0.7], [0, -0.35], [-0.55, -0.7]].map(p => new T.Vector2(p[0], p[1])));
+  const nord = ajoute(new T.ShapeGeometry(fleche), m.vitre, 8.6, 0.02, 6.4);
+  nord.rotation.x = -Math.PI / 2;
+  nord.castShadow = false;
 
   let angle = -0.55, demande = 0, prise = null;
   function rendre() {
@@ -94,8 +97,7 @@ export function monterMaison(toile) {
   return heure => {
     const s = soleil(heure);
     jour.position.copy(s.dir).multiplyScalar(45);
-    jour.color.setHSL(0.09, 0.9, 0.62 + 0.3 * (s.haut / 0.6));
-    astre.position.copy(s.dir).multiplyScalar(14);
+    jour.color.setHSL(0.09, 0.7, 0.8 + 0.16 * (s.haut / 0.6));
     demander();
     return s;
   };

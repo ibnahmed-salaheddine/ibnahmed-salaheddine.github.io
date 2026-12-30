@@ -1,12 +1,11 @@
-// Connects the control panel (HTML buttons) to the 3D motor.
+// Connects the control panel (HTML buttons) to the 3D motor. The home page has no panel: the motor turns slowly.
 // The speeds 100, 300 and 600 come from the Unity script of the digital twin.
 const scene = document.querySelector("[data-moteur]");
 const toile = scene.querySelector("canvas");
 const pupitre = document.querySelector("[data-pupitre]");
-const boutons = [...pupitre.querySelectorAll("[data-vitesse]")];
-const urgence = pupitre.querySelector("[data-urgence]");
-const mesure = pupitre.querySelector("[data-mesure]");
-const message = pupitre.querySelector("[data-message]");
+const p = s => pupitre ? pupitre.querySelector(s) : null;
+const boutons = pupitre ? [...pupitre.querySelectorAll("[data-vitesse]")] : [];
+const urgence = p("[data-urgence]"), mesure = p("[data-mesure]"), message = p("[data-message]");
 const recit = document.querySelector("[data-recit]");
 const ouverture = document.querySelector("[data-ouverture]");
 let moteur = null, bloque = false, consigne = 0;
@@ -24,7 +23,7 @@ boutons.forEach(b => b.addEventListener("click", () => {
   const v = Number(b.dataset.vitesse);
   appliquer(v, v ? `Speed ${v} sent.` : "Motor stopped.");
 }));
-urgence.addEventListener("click", () => {
+if (urgence) urgence.addEventListener("click", () => {
   bloque = !bloque;
   urgence.setAttribute("aria-pressed", String(bloque));
   urgence.querySelector("span").textContent = bloque ? "Reset" : "Emergency stop";
@@ -41,10 +40,10 @@ function etape() {
   return (-r.top / (r.height - innerHeight)) * (blocs - 1);
 }
 
-// Free space between the buttons and the panel, in pixels from the top of the screen.
+// Free space under the buttons, in pixels from the top of the screen.
 function bande() {
   const haut = recit.getBoundingClientRect().top;
-  return [recit.querySelector(".boutons").getBoundingClientRect().bottom - haut, pupitre.getBoundingClientRect().top - haut];
+  return [recit.querySelector(".boutons").getBoundingClientRect().bottom - haut, innerHeight - 16];
 }
 
 async function demarrer() {
@@ -54,7 +53,7 @@ async function demarrer() {
     moteur = monterMoteur(toile, {
       etape: recit ? etape : null,
       bande: recit ? bande : null,
-      mesure: v => { if (v !== dernier) { dernier = v; mesure.textContent = v; } }
+      mesure: v => { if (mesure && v !== dernier) { dernier = v; mesure.textContent = v; } }
     });
     scene.classList.add("pret");
     if (ouverture) {
@@ -67,7 +66,7 @@ async function demarrer() {
   } catch (e) {
     // Without WebGL, the still image and all the text stay available.
     scene.classList.add("sans-3d");
-    message.textContent = "3D is not available on this device.";
+    if (message) message.textContent = "3D is not available on this device.";
   }
 }
 // The page shows first, the 3D comes after.
