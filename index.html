@@ -5,11 +5,11 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Salaheddine Ibnahmed, automation and industrial maintenance</title>
-<meta name="description" content="Electrical engineering student in Casablanca. Siemens PLCs, digital twin, supervision and maintenance. Looking for a first job.">
-<meta name="theme-color" content="#1233a8">
-<meta property="og:title" content="Salaheddine Ibnahmed, automation and industrial maintenance">
-<meta property="og:description" content="Electrical engineering student in Casablanca. Siemens PLCs, digital twin, supervision and maintenance. Looking for a first job.">
+<title>Salaheddine Ibnahmed, industrial automation and maintenance</title>
+<meta name="description" content="Electrical engineering student in Casablanca. Siemens PLCs, HMI, digital twin, supervision and maintenance. Looking for a first job.">
+<meta name="theme-color" content="#eef1f3">
+<meta property="og:title" content="Salaheddine Ibnahmed, industrial automation and maintenance">
+<meta property="og:description" content="Electrical engineering student in Casablanca. Siemens PLCs, HMI, digital twin, supervision and maintenance. Looking for a first job.">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -20,104 +20,70 @@
 <a class="saut" href="#content">Skip to content</a>
 <header class="tete">
   <a class="nom" href="index.html">Salaheddine Ibnahmed</a>
-  <nav aria-label="Main navigation"><a href="#projects">Projects</a><a href="#background">Background</a><a href="#contact">Contact</a></nav>
+  <nav aria-label="Main navigation"><a href="#projects">Projects</a><a href="#background">Background</a><a href="#contact">Contact</a><a href="salaheddine-ibnahmed-cv.pdf">CV</a></nav>
 </header>
 <main id="content">
 <div class="recit" data-recit>
   <div class="scene" data-moteur><img class="fixe" src="images/motor.webp" width="1400" height="900" alt=""><canvas role="img" aria-label="Asynchronous motor in 3D. It opens part by part as you scroll."></canvas></div>
   <div class="etapes">
     <div class="debut" data-etape>
-      <h1>I make machines run</h1>
-      <p>I am an electrical engineering student in Casablanca, looking for my first job in automation or industrial maintenance.</p>
-      <div class="boutons"><a class="bouton plein" href="salaheddine-ibnahmed-cv.pdf">View my CV</a><a class="bouton" href="#contact">Contact me</a></div>
-      <div class="pupitre" data-pupitre>
-      <p class="mesure"><span data-mesure>0</span><small>simulated speed</small></p>
-      <div class="touches" role="group" aria-label="Control the motor">
-        <button type="button" data-vitesse="0" aria-pressed="true">Stop</button>
-        <button type="button" data-vitesse="100" aria-pressed="false">100</button>
-        <button type="button" data-vitesse="300" aria-pressed="false">300</button>
-        <button type="button" data-vitesse="600" aria-pressed="false">600</button>
-        <button type="button" data-urgence aria-pressed="false"><span>Emergency stop</span></button>
-      </div>
-      <p class="message" data-message aria-live="polite"></p>
-    </div>
+      <h1>Industrial automation and maintenance</h1>
+      <p>I am Salaheddine Ibnahmed, an electrical engineering student in Casablanca. I completed three internships in industry, and I am looking for my first job.</p>
+      <div class="boutons"><a class="bouton plein" href="salaheddine-ibnahmed-cv.pdf">View my CV</a><a class="bouton" href="#projects">See the projects</a></div>
     </div>
     <div class="suite-recit" data-etape>
-      <h2>A motor has to breathe</h2>
-      <p>The fan keeps the motor cool. At <a href="canpack.html">Canpack</a>, I checked the temperature of the motors every day with an infrared thermometer.</p>
+      <h2>Condition monitoring</h2>
+      <p>At <a href="canpack.html">Canpack</a>, I checked the temperature of the motors every day with an infrared thermometer, and the cooling of the electrical cabinets.</p>
     </div>
     <div class="suite-recit" data-etape>
-      <h2>The fault is often in the copper</h2>
-      <p>A damaged winding stopped a motor from starting at low speed. I followed the fault from the tripping circuit breaker to the winding.</p>
+      <h2>Fault diagnosis</h2>
+      <p>A two-speed motor started directly at high speed and tripped its circuit breaker. The cause was a damaged low-speed winding.</p>
     </div>
     <div class="suite-recit" data-etape>
-      <h2>The PLC sets the speed</h2>
-      <p>In my <a href="digital-twin.html">digital twin</a>, a Siemens <span class="insecable">S7-1500</span> PLC controls the rotor, and the 3D model follows in real time.</p>
+      <h2>PLC control</h2>
+      <p>In my <a href="digital-twin.html">digital twin</a>, a Siemens <span class="insecable">S7-1500</span> program sets the speed of the rotor, and the 3D model follows in real time.</p>
     </div>
   </div>
 </div>
 
-<section class="bande sombre" aria-labelledby="titre-station">
-  <h2 id="titre-station">Start a production cycle</h2>
-  <p class="intro">During my internship at Coca-Cola, I designed a dosing and mixing station on my own in TIA Portal. This is its logic, rebuilt for the web. Empty a silo to see the alarm stop the cycle.</p>
-  <div class="station" data-malaxeur>
-      <svg viewBox="0 0 600 640" role="img" aria-label="Mixing station: three silos feed a tank with a mixer and a drain valve.">
-        <g>
-          <clipPath id="s1"><path d="M38 34h104v96l-40 52h-24l-40-52z"/></clipPath>
-          <g clip-path="url(#s1)" data-silo1><rect class="l1" x="38" y="62" width="104" height="122" fill="#ff7a2e"/></g>
-          <path class="cuve" d="M38 34h104v96l-40 52h-24l-40-52z"/><text x="90" y="24">Ingredient 1</text>
-          <g class="l1" data-ligne="1"><path class="tuyau" d="M90 184V262H212V352"/><path class="flux" d="M90 184V262H212V352"/>
-          <path class="vanne" d="M77 196h26l-26 26h26z"/><circle class="vanne" cx="150" cy="262" r="14"/></g></g>
-        <g>
-          <clipPath id="s2"><path d="M248 34h104v96l-40 52h-24l-40-52z"/></clipPath>
-          <g clip-path="url(#s2)"><rect class="l2" x="248" y="62" width="104" height="122" fill="#ffd24a"/></g>
-          <path class="cuve" d="M248 34h104v96l-40 52h-24l-40-52z"/><text x="300" y="24">Ingredient 2</text>
-          <g class="l2" data-ligne="2"><path class="tuyau" d="M300 184V236H252V352"/><path class="flux" d="M300 184V236H252V352"/>
-          <path class="vanne" d="M287 196h26l-26 26h26z"/><circle class="vanne" cx="252" cy="286" r="14"/></g></g>
-        <g>
-          <clipPath id="s3"><path d="M458 34h104v96l-40 52h-24l-40-52z"/></clipPath>
-          <g clip-path="url(#s3)"><rect class="l3" x="458" y="62" width="104" height="122" fill="#8fd0ff"/></g>
-          <path class="cuve" d="M458 34h104v96l-40 52h-24l-40-52z"/><text x="510" y="24">Water</text>
-          <g class="l3" data-ligne="3"><path class="tuyau" d="M510 184V262H388V352"/><path class="flux" d="M510 184V262H388V352"/>
-          <path class="vanne" d="M497 196h26l-26 26h26z"/><circle class="vanne" cx="450" cy="262" r="14"/></g></g>
-        <clipPath id="cuve"><path d="M170 345h260v136l-104 74h-52l-104-74z"/></clipPath>
-        <g clip-path="url(#cuve)"><rect data-couche x="170" y="556" width="260" height="0" fill="#ff7a2e"/><rect data-couche x="170" y="556" width="260" height="0" fill="#ffd24a"/><rect data-couche x="170" y="556" width="260" height="0" fill="#8fd0ff"/><rect data-melange x="170" y="556" width="260" height="0" fill="#f0a07a" opacity="0"/></g>
-        <path class="cuve" d="M170 345h260v136l-104 74h-52l-104-74z"/>
-        <g class="helice" data-helice><path d="M300 330V480" stroke="#fff" stroke-width="7"/><path class="pale" d="M238 466q31-10 62 14q31 24 62 14v-20q-31 10-62-14q-31-24-62-14z" fill="#fff"/><rect class="carter vanne" x="278" y="272" width="44" height="62" rx="5"/></g>
-        <g class="l5" data-ligne="5"><path class="tuyau" d="M300 557V638"/><path class="flux" d="M300 557V638"/><path class="vanne" d="M287 580h26l-26 26h26z"/></g>
-      </svg>
-      <div>
-        <p class="etat" data-etat aria-live="polite">Waiting</p>
-        <ol class="pas"><li data-pas aria-current="step">Waiting</li><li data-pas>Dosing ingredient 1</li><li data-pas>Dosing ingredient 2</li><li data-pas>Dosing water</li><li data-pas>Mixing</li><li data-pas>Draining</li></ol>
-        <dl class="compteurs"><div><dt>Tank (L)</dt><dd data-niveau>0</dd></div><div><dt>Mixing (s)</dt><dd data-reste>0</dd></div><div><dt>Cycles</dt><dd data-cycles>0</dd></div></dl>
-        <div class="touches" role="group" aria-label="Control the station"><button type="button" data-action="marche">Start</button><button type="button" data-action="arret">Stop</button><button type="button" class="danger" data-action="vider">Empty silo 1</button><button type="button" data-action="acquitter">Acknowledge alarm</button></div>
-      </div>
-    </div>
-  <div class="boutons"><a class="bouton" href="mixing-station.html">See the station program</a></div>
+<section class="bande" aria-labelledby="titre-bilan">
+  <h2 id="titre-bilan">Results</h2>
+  <ul class="bilan">
+    <li><h3><a href="mixing-station.html">Dosing and mixing station, Coca-Cola</a></h3><p>A complete automatic cycle with manual mode, latched alarms and operator screens, designed on my own during the internship.</p><p class="outils">TIA Portal, <span class="insecable">S7-300</span>, TP700 Comfort</p></li>
+    <li><h3><a href="scada.html">Power grid supervision</a></h3><p>All three tested faults were identified correctly. After a 25% loss of generation, shedding 5% of the load brings the frequency back to 49.52 Hz.</p><p class="outils"><span class="insecable">S7-1500</span>, WinCC, MATLAB/Simulink</p></li>
+    <li><h3><a href="solar-house.html">Off-grid solar house</a></h3><p>100% of the needs are covered over a typical year, for about 3.5 times less than a diesel generator over 20 years.</p><p class="outils">MATLAB/Simulink, PVsyst</p></li>
+    <li><h3><a href="canpack.html">Electrical maintenance, Canpack</a></h3><p>Motor fault diagnosis and motor replacement on a can production line, and a line conversion from 25 cl to 33 cl.</p><p class="outils">Two-month internship</p></li>
+  </ul>
 </section>
 
-<div class="bande" id="projects">
+<div class="bande projets" id="projects">
+  <article class="projet phare">
+    <figure class="pupitre-hmi"><img src="images/mixer-overview.jpg" width="799" height="342" loading="lazy" alt="Operator screen: three silos, valves, pumps and the mixing tank with its level."><figcaption>The operator screen I designed for the TP700 panel. Its labels are in French.</figcaption></figure>
+    <div><h2><a href="mixing-station.html">Dosing and mixing station for Coca-Cola</a></h2>
+    <p>During my internship at the COBOMI plant in Nouaceur, I designed the station, wrote the PLC program and drew the operator screens. The first fault stops every output, and the alarm stays on until the operator acknowledges it.</p>
+    <p class="outils">TIA Portal, CPU <span class="insecable">315-2 PN/DP</span>, TP700 Comfort</p></div>
+  </article>
   <article class="projet">
     <figure class="vue pleine"><img src="images/motor-open.webp" width="1600" height="900" loading="lazy" alt="The digital twin motor, opened: cover, fan, housing, stator, rotor and end shields."></figure>
     <div><h2><a href="digital-twin.html">Digital twin of a motor</a></h2>
-    <p>You control the motor from the 3D view, the PLC runs the command, and the measurements come back in real time. You can test without any risk for the machine.</p>
+    <p>The operator controls the motor from the 3D view, the PLC runs the command, and the measurements come back in real time. A command can be tested without any risk for the machine.</p>
     <p class="outils"><span class="insecable">S7-1500</span>, TIA Portal, Node-RED, MQTT, Grafana, Unity</p></div>
   </article>
   <article class="projet">
-    <figure class="vue sombre"><svg class="courbe" viewBox="0 0 640 340" role="img" aria-label="Grid frequency in hertz for 30 seconds after a loss of generation, with and without load shedding."><path class="limite" d="M52 223.8H632"/><text x="0" y="228.8">49</text><path class="grille" d="M52 121.0H632"/><text x="0" y="126.0">49.5</text><path class="grille" d="M52 18.3H632"/><text x="0" y="23.3">50</text><text x="52" y="332">0 s</text><text x="245" y="332">10 s</text><text x="439" y="332">20 s</text><path class="a" data-sans d="M52.0 18.3L53.9 18.3L55.9 18.3L57.8 18.3L59.7 18.3L61.7 18.3L63.6 18.3L65.5 18.3L67.5 18.3L69.4 18.3L71.3 18.3L73.3 18.3L75.2 18.3L77.1 18.3L79.1 18.3L81.0 18.3L82.9 18.3L84.9 18.3L86.8 18.3L88.7 18.3L90.7 18.3L92.6 43.8L94.5 68.9L96.5 93.2L98.4 116.6L100.3 138.9L102.3 159.9L104.2 179.5L106.1 197.6L108.1 214.0L110.0 228.8L111.9 241.8L113.9 253.0L115.8 262.4L117.7 270.1L119.7 275.9L121.6 280.1L123.5 282.6L125.5 283.5L127.4 282.9L129.3 280.8L131.3 277.5L133.2 273.0L135.1 267.3L137.1 260.7L139.0 253.3L140.9 245.1L142.9 236.4L144.8 227.1L146.7 217.6L148.7 207.8L150.6 197.8L152.5 187.9L154.5 178.1L156.4 168.4L158.3 159.0L160.3 150.0L162.2 141.4L164.1 133.3L166.1 125.7L168.0 118.8L169.9 112.4L171.9 106.7L173.8 101.7L175.7 97.3L177.7 93.7L179.6 90.8L181.5 88.5L183.5 86.9L185.4 85.9L187.3 85.5L189.3 85.8L191.2 86.5L193.1 87.8L195.1 89.6L197.0 91.7L198.9 94.3L200.9 97.1L202.8 100.3L204.7 103.6L206.7 107.2L208.6 110.9L210.5 114.7L212.5 118.5L214.4 122.3L216.3 126.1L218.3 129.8L220.2 133.4L222.1 136.9L224.1 140.2L226.0 143.4L227.9 146.3L229.9 149.0L231.8 151.4L233.7 153.6L235.7 155.6L237.6 157.3L239.5 158.7L241.5 159.8L243.4 160.7L245.3 161.3L247.3 161.7L249.2 161.8L251.1 161.7L253.1 161.4L255.0 161.0L256.9 160.3L258.9 159.5L260.8 158.5L262.7 157.4L264.7 156.2L266.6 154.9L268.5 153.5L270.5 152.1L272.4 150.6L274.3 149.2L276.3 147.7L278.2 146.2L280.1 144.8L282.1 143.4L284.0 142.0L285.9 140.8L287.9 139.6L289.8 138.4L291.7 137.4L293.7 136.4L295.6 135.6L297.5 134.8L299.5 134.2L301.4 133.7L303.3 133.2L305.3 132.9L307.2 132.6L309.1 132.5L311.1 132.4L313.0 132.5L314.9 132.6L316.9 132.8L318.8 133.0L320.7 133.3L322.7 133.7L324.6 134.1L326.5 134.6L328.5 135.1L330.4 135.6L332.3 136.2L334.3 136.7L336.2 137.3L338.1 137.9L340.1 138.4L342.0 139.0L343.9 139.5L345.9 140.0L347.8 140.5L349.7 141.0L351.7 141.4L353.6 141.8L355.5 142.2L357.5 142.5L359.4 142.8L361.3 143.1L363.3 143.3L365.2 143.5L367.1 143.6L369.1 143.7L371.0 143.7L372.9 143.8L374.9 143.7L376.8 143.7L378.7 143.6L380.7 143.5L382.6 143.4L384.5 143.3L386.5 143.1L388.4 142.9L390.3 142.7L392.3 142.5L394.2 142.3L396.1 142.1L398.1 141.9L400.0 141.7L401.9 141.4L403.9 141.2L405.8 141.0L407.7 140.8L409.7 140.6L411.6 140.5L413.5 140.3L415.5 140.1L417.4 140.0L419.3 139.9L421.3 139.8L423.2 139.7L425.1 139.6L427.1 139.5L429.0 139.5L430.9 139.4L432.9 139.4L434.8 139.4L436.7 139.4L438.7 139.4L440.6 139.4L442.5 139.5L444.5 139.5L446.4 139.6L448.3 139.6L450.3 139.7L452.2 139.8L454.1 139.9L456.1 139.9L458.0 140.0L459.9 140.1L461.9 140.2L463.8 140.3L465.7 140.4L467.7 140.4L469.6 140.5L471.5 140.6L473.5 140.7L475.4 140.7L477.3 140.8L479.3 140.8L481.2 140.9L483.1 140.9L485.1 141.0L487.0 141.0L488.9 141.0L490.9 141.0L492.8 141.1L494.7 141.1L496.7 141.1L498.6 141.1L500.5 141.1L502.5 141.1L504.4 141.0L506.3 141.0L508.3 141.0L510.2 141.0L512.1 141.0L514.1 140.9L516.0 140.9L517.9 140.9L519.9 140.8L521.8 140.8L523.7 140.8L525.7 140.7L527.6 140.7L529.5 140.7L531.5 140.6L533.4 140.6L535.3 140.6L537.3 140.6L539.2 140.5L541.1 140.5L543.1 140.5L545.0 140.5L546.9 140.5L548.9 140.5L550.8 140.4L552.7 140.4L554.7 140.4L556.6 140.4L558.5 140.4L560.5 140.4L562.4 140.4L564.3 140.4L566.3 140.4L568.2 140.4L570.1 140.5L572.1 140.5L574.0 140.5L575.9 140.5L577.9 140.5L579.8 140.5L581.7 140.5L583.7 140.5L585.6 140.5L587.5 140.6L589.5 140.6L591.4 140.6L593.3 140.6L595.3 140.6L597.2 140.6L599.1 140.6L601.1 140.6L603.0 140.6L604.9 140.6L606.9 140.7L608.8 140.7L610.7 140.7L612.7 140.7L614.6 140.7L616.5 140.7L618.5 140.7L620.4 140.7L622.3 140.7L624.3 140.7L626.2 140.7L628.1 140.7L630.1 140.7L632.0 140.7"/><path class="b" data-avec d="M52.0 18.3L53.9 18.3L55.9 18.3L57.8 18.3L59.7 18.3L61.7 18.3L63.6 18.3L65.5 18.3L67.5 18.3L69.4 18.3L71.3 18.3L73.3 18.3L75.2 18.3L77.1 18.3L79.1 18.3L81.0 18.3L82.9 18.3L84.9 18.3L86.8 18.3L88.7 18.3L90.7 18.3L92.6 43.8L94.5 68.9L96.5 93.2L98.4 116.6L100.3 138.9L102.3 159.9L104.2 179.5L106.1 197.6L108.1 214.0L110.0 227.0L111.9 234.9L113.9 241.2L115.8 245.8L117.7 248.8L119.7 250.3L121.6 250.4L123.5 249.0L125.5 246.4L127.4 242.6L129.3 237.8L131.3 232.0L133.2 225.3L135.1 217.9L137.1 209.9L139.0 201.4L140.9 192.6L142.9 183.4L144.8 174.1L146.7 164.8L148.7 155.5L150.6 146.3L152.5 137.3L154.5 128.7L156.4 120.4L158.3 112.6L160.3 105.2L162.2 98.4L164.1 92.2L166.1 86.6L168.0 81.5L169.9 77.2L171.9 73.5L173.8 70.4L175.7 68.0L177.7 66.2L179.6 65.0L181.5 64.4L183.5 64.4L185.4 64.9L187.3 65.9L189.3 67.4L191.2 69.2L193.1 71.5L195.1 74.0L197.0 76.9L198.9 79.9L200.9 83.2L202.8 86.6L204.7 90.2L206.7 93.7L208.6 97.3L210.5 100.9L212.5 104.5L214.4 107.9L216.3 111.2L218.3 114.4L220.2 117.5L222.1 120.3L224.1 122.9L226.0 125.3L227.9 127.5L229.9 129.4L231.8 131.1L233.7 132.6L235.7 133.8L237.6 134.7L239.5 135.4L241.5 135.8L243.4 136.1L245.3 136.1L247.3 135.9L249.2 135.5L251.1 135.0L253.1 134.2L255.0 133.4L256.9 132.4L258.9 131.3L260.8 130.1L262.7 128.8L264.7 127.5L266.6 126.2L268.5 124.8L270.5 123.4L272.4 122.0L274.3 120.7L276.3 119.3L278.2 118.0L280.1 116.8L282.1 115.6L284.0 114.6L285.9 113.5L287.9 112.6L289.8 111.8L291.7 111.0L293.7 110.4L295.6 109.8L297.5 109.4L299.5 109.0L301.4 108.7L303.3 108.6L305.3 108.5L307.2 108.5L309.1 108.5L311.1 108.7L313.0 108.9L314.9 109.2L316.9 109.5L318.8 109.9L320.7 110.3L322.7 110.8L324.6 111.2L326.5 111.7L328.5 112.3L330.4 112.8L332.3 113.3L334.3 113.9L336.2 114.4L338.1 114.9L340.1 115.4L342.0 115.9L343.9 116.3L345.9 116.7L347.8 117.1L349.7 117.5L351.7 117.8L353.6 118.1L355.5 118.4L357.5 118.6L359.4 118.8L361.3 118.9L363.3 119.0L365.2 119.1L367.1 119.1L369.1 119.1L371.0 119.1L372.9 119.0L374.9 118.9L376.8 118.8L378.7 118.7L380.7 118.6L382.6 118.4L384.5 118.2L386.5 118.0L388.4 117.8L390.3 117.6L392.3 117.4L394.2 117.2L396.1 117.0L398.1 116.8L400.0 116.6L401.9 116.4L403.9 116.2L405.8 116.1L407.7 115.9L409.7 115.8L411.6 115.6L413.5 115.5L415.5 115.4L417.4 115.3L419.3 115.2L421.3 115.1L423.2 115.1L425.1 115.0L427.1 115.0L429.0 115.0L430.9 115.0L432.9 115.0L434.8 115.0L436.7 115.1L438.7 115.1L440.6 115.2L442.5 115.2L444.5 115.3L446.4 115.3L448.3 115.4L450.3 115.5L452.2 115.6L454.1 115.6L456.1 115.7L458.0 115.8L459.9 115.9L461.9 116.0L463.8 116.0L465.7 116.1L467.7 116.2L469.6 116.2L471.5 116.3L473.5 116.3L475.4 116.4L477.3 116.4L479.3 116.5L481.2 116.5L483.1 116.5L485.1 116.5L487.0 116.6L488.9 116.6L490.9 116.6L492.8 116.6L494.7 116.6L496.7 116.6L498.6 116.6L500.5 116.5L502.5 116.5L504.4 116.5L506.3 116.5L508.3 116.5L510.2 116.4L512.1 116.4L514.1 116.4L516.0 116.3L517.9 116.3L519.9 116.3L521.8 116.2L523.7 116.2L525.7 116.2L527.6 116.2L529.5 116.1L531.5 116.1L533.4 116.1L535.3 116.1L537.3 116.0L539.2 116.0L541.1 116.0L543.1 116.0L545.0 116.0L546.9 116.0L548.9 116.0L550.8 116.0L552.7 116.0L554.7 116.0L556.6 116.0L558.5 116.0L560.5 116.0L562.4 116.0L564.3 116.0L566.3 116.0L568.2 116.0L570.1 116.0L572.1 116.0L574.0 116.0L575.9 116.1L577.9 116.1L579.8 116.1L581.7 116.1L583.7 116.1L585.6 116.1L587.5 116.1L589.5 116.1L591.4 116.1L593.3 116.2L595.3 116.2L597.2 116.2L599.1 116.2L601.1 116.2L603.0 116.2L604.9 116.2L606.9 116.2L608.8 116.2L610.7 116.2L612.7 116.2L614.6 116.2L616.5 116.2L618.5 116.2L620.4 116.2L622.3 116.2L624.3 116.2L626.2 116.2L628.1 116.2L630.1 116.2L632.0 116.2"/></svg></figure>
+    <figure class="vue graphe"><svg class="courbe" viewBox="0 0 640 340" role="img" aria-label="Grid frequency in hertz for 30 seconds after a loss of generation, with and without load shedding."><path class="limite" d="M52 223.8H632"/><text x="0" y="228.8">49</text><path class="grille" d="M52 121.0H632"/><text x="0" y="126.0">49.5</text><path class="grille" d="M52 18.3H632"/><text x="0" y="23.3">50</text><text x="52" y="332">0 s</text><text x="245" y="332">10 s</text><text x="439" y="332">20 s</text><path class="a" data-sans d="M52.0 18.3L53.9 18.3L55.9 18.3L57.8 18.3L59.7 18.3L61.7 18.3L63.6 18.3L65.5 18.3L67.5 18.3L69.4 18.3L71.3 18.3L73.3 18.3L75.2 18.3L77.1 18.3L79.1 18.3L81.0 18.3L82.9 18.3L84.9 18.3L86.8 18.3L88.7 18.3L90.7 18.3L92.6 43.8L94.5 68.9L96.5 93.2L98.4 116.6L100.3 138.9L102.3 159.9L104.2 179.5L106.1 197.6L108.1 214.0L110.0 228.8L111.9 241.8L113.9 253.0L115.8 262.4L117.7 270.1L119.7 275.9L121.6 280.1L123.5 282.6L125.5 283.5L127.4 282.9L129.3 280.8L131.3 277.5L133.2 273.0L135.1 267.3L137.1 260.7L139.0 253.3L140.9 245.1L142.9 236.4L144.8 227.1L146.7 217.6L148.7 207.8L150.6 197.8L152.5 187.9L154.5 178.1L156.4 168.4L158.3 159.0L160.3 150.0L162.2 141.4L164.1 133.3L166.1 125.7L168.0 118.8L169.9 112.4L171.9 106.7L173.8 101.7L175.7 97.3L177.7 93.7L179.6 90.8L181.5 88.5L183.5 86.9L185.4 85.9L187.3 85.5L189.3 85.8L191.2 86.5L193.1 87.8L195.1 89.6L197.0 91.7L198.9 94.3L200.9 97.1L202.8 100.3L204.7 103.6L206.7 107.2L208.6 110.9L210.5 114.7L212.5 118.5L214.4 122.3L216.3 126.1L218.3 129.8L220.2 133.4L222.1 136.9L224.1 140.2L226.0 143.4L227.9 146.3L229.9 149.0L231.8 151.4L233.7 153.6L235.7 155.6L237.6 157.3L239.5 158.7L241.5 159.8L243.4 160.7L245.3 161.3L247.3 161.7L249.2 161.8L251.1 161.7L253.1 161.4L255.0 161.0L256.9 160.3L258.9 159.5L260.8 158.5L262.7 157.4L264.7 156.2L266.6 154.9L268.5 153.5L270.5 152.1L272.4 150.6L274.3 149.2L276.3 147.7L278.2 146.2L280.1 144.8L282.1 143.4L284.0 142.0L285.9 140.8L287.9 139.6L289.8 138.4L291.7 137.4L293.7 136.4L295.6 135.6L297.5 134.8L299.5 134.2L301.4 133.7L303.3 133.2L305.3 132.9L307.2 132.6L309.1 132.5L311.1 132.4L313.0 132.5L314.9 132.6L316.9 132.8L318.8 133.0L320.7 133.3L322.7 133.7L324.6 134.1L326.5 134.6L328.5 135.1L330.4 135.6L332.3 136.2L334.3 136.7L336.2 137.3L338.1 137.9L340.1 138.4L342.0 139.0L343.9 139.5L345.9 140.0L347.8 140.5L349.7 141.0L351.7 141.4L353.6 141.8L355.5 142.2L357.5 142.5L359.4 142.8L361.3 143.1L363.3 143.3L365.2 143.5L367.1 143.6L369.1 143.7L371.0 143.7L372.9 143.8L374.9 143.7L376.8 143.7L378.7 143.6L380.7 143.5L382.6 143.4L384.5 143.3L386.5 143.1L388.4 142.9L390.3 142.7L392.3 142.5L394.2 142.3L396.1 142.1L398.1 141.9L400.0 141.7L401.9 141.4L403.9 141.2L405.8 141.0L407.7 140.8L409.7 140.6L411.6 140.5L413.5 140.3L415.5 140.1L417.4 140.0L419.3 139.9L421.3 139.8L423.2 139.7L425.1 139.6L427.1 139.5L429.0 139.5L430.9 139.4L432.9 139.4L434.8 139.4L436.7 139.4L438.7 139.4L440.6 139.4L442.5 139.5L444.5 139.5L446.4 139.6L448.3 139.6L450.3 139.7L452.2 139.8L454.1 139.9L456.1 139.9L458.0 140.0L459.9 140.1L461.9 140.2L463.8 140.3L465.7 140.4L467.7 140.4L469.6 140.5L471.5 140.6L473.5 140.7L475.4 140.7L477.3 140.8L479.3 140.8L481.2 140.9L483.1 140.9L485.1 141.0L487.0 141.0L488.9 141.0L490.9 141.0L492.8 141.1L494.7 141.1L496.7 141.1L498.6 141.1L500.5 141.1L502.5 141.1L504.4 141.0L506.3 141.0L508.3 141.0L510.2 141.0L512.1 141.0L514.1 140.9L516.0 140.9L517.9 140.9L519.9 140.8L521.8 140.8L523.7 140.8L525.7 140.7L527.6 140.7L529.5 140.7L531.5 140.6L533.4 140.6L535.3 140.6L537.3 140.6L539.2 140.5L541.1 140.5L543.1 140.5L545.0 140.5L546.9 140.5L548.9 140.5L550.8 140.4L552.7 140.4L554.7 140.4L556.6 140.4L558.5 140.4L560.5 140.4L562.4 140.4L564.3 140.4L566.3 140.4L568.2 140.4L570.1 140.5L572.1 140.5L574.0 140.5L575.9 140.5L577.9 140.5L579.8 140.5L581.7 140.5L583.7 140.5L585.6 140.5L587.5 140.6L589.5 140.6L591.4 140.6L593.3 140.6L595.3 140.6L597.2 140.6L599.1 140.6L601.1 140.6L603.0 140.6L604.9 140.6L606.9 140.7L608.8 140.7L610.7 140.7L612.7 140.7L614.6 140.7L616.5 140.7L618.5 140.7L620.4 140.7L622.3 140.7L624.3 140.7L626.2 140.7L628.1 140.7L630.1 140.7L632.0 140.7"/><path class="b" data-avec d="M52.0 18.3L53.9 18.3L55.9 18.3L57.8 18.3L59.7 18.3L61.7 18.3L63.6 18.3L65.5 18.3L67.5 18.3L69.4 18.3L71.3 18.3L73.3 18.3L75.2 18.3L77.1 18.3L79.1 18.3L81.0 18.3L82.9 18.3L84.9 18.3L86.8 18.3L88.7 18.3L90.7 18.3L92.6 43.8L94.5 68.9L96.5 93.2L98.4 116.6L100.3 138.9L102.3 159.9L104.2 179.5L106.1 197.6L108.1 214.0L110.0 227.0L111.9 234.9L113.9 241.2L115.8 245.8L117.7 248.8L119.7 250.3L121.6 250.4L123.5 249.0L125.5 246.4L127.4 242.6L129.3 237.8L131.3 232.0L133.2 225.3L135.1 217.9L137.1 209.9L139.0 201.4L140.9 192.6L142.9 183.4L144.8 174.1L146.7 164.8L148.7 155.5L150.6 146.3L152.5 137.3L154.5 128.7L156.4 120.4L158.3 112.6L160.3 105.2L162.2 98.4L164.1 92.2L166.1 86.6L168.0 81.5L169.9 77.2L171.9 73.5L173.8 70.4L175.7 68.0L177.7 66.2L179.6 65.0L181.5 64.4L183.5 64.4L185.4 64.9L187.3 65.9L189.3 67.4L191.2 69.2L193.1 71.5L195.1 74.0L197.0 76.9L198.9 79.9L200.9 83.2L202.8 86.6L204.7 90.2L206.7 93.7L208.6 97.3L210.5 100.9L212.5 104.5L214.4 107.9L216.3 111.2L218.3 114.4L220.2 117.5L222.1 120.3L224.1 122.9L226.0 125.3L227.9 127.5L229.9 129.4L231.8 131.1L233.7 132.6L235.7 133.8L237.6 134.7L239.5 135.4L241.5 135.8L243.4 136.1L245.3 136.1L247.3 135.9L249.2 135.5L251.1 135.0L253.1 134.2L255.0 133.4L256.9 132.4L258.9 131.3L260.8 130.1L262.7 128.8L264.7 127.5L266.6 126.2L268.5 124.8L270.5 123.4L272.4 122.0L274.3 120.7L276.3 119.3L278.2 118.0L280.1 116.8L282.1 115.6L284.0 114.6L285.9 113.5L287.9 112.6L289.8 111.8L291.7 111.0L293.7 110.4L295.6 109.8L297.5 109.4L299.5 109.0L301.4 108.7L303.3 108.6L305.3 108.5L307.2 108.5L309.1 108.5L311.1 108.7L313.0 108.9L314.9 109.2L316.9 109.5L318.8 109.9L320.7 110.3L322.7 110.8L324.6 111.2L326.5 111.7L328.5 112.3L330.4 112.8L332.3 113.3L334.3 113.9L336.2 114.4L338.1 114.9L340.1 115.4L342.0 115.9L343.9 116.3L345.9 116.7L347.8 117.1L349.7 117.5L351.7 117.8L353.6 118.1L355.5 118.4L357.5 118.6L359.4 118.8L361.3 118.9L363.3 119.0L365.2 119.1L367.1 119.1L369.1 119.1L371.0 119.1L372.9 119.0L374.9 118.9L376.8 118.8L378.7 118.7L380.7 118.6L382.6 118.4L384.5 118.2L386.5 118.0L388.4 117.8L390.3 117.6L392.3 117.4L394.2 117.2L396.1 117.0L398.1 116.8L400.0 116.6L401.9 116.4L403.9 116.2L405.8 116.1L407.7 115.9L409.7 115.8L411.6 115.6L413.5 115.5L415.5 115.4L417.4 115.3L419.3 115.2L421.3 115.1L423.2 115.1L425.1 115.0L427.1 115.0L429.0 115.0L430.9 115.0L432.9 115.0L434.8 115.0L436.7 115.1L438.7 115.1L440.6 115.2L442.5 115.2L444.5 115.3L446.4 115.3L448.3 115.4L450.3 115.5L452.2 115.6L454.1 115.6L456.1 115.7L458.0 115.8L459.9 115.9L461.9 116.0L463.8 116.0L465.7 116.1L467.7 116.2L469.6 116.2L471.5 116.3L473.5 116.3L475.4 116.4L477.3 116.4L479.3 116.5L481.2 116.5L483.1 116.5L485.1 116.5L487.0 116.6L488.9 116.6L490.9 116.6L492.8 116.6L494.7 116.6L496.7 116.6L498.6 116.6L500.5 116.5L502.5 116.5L504.4 116.5L506.3 116.5L508.3 116.5L510.2 116.4L512.1 116.4L514.1 116.4L516.0 116.3L517.9 116.3L519.9 116.3L521.8 116.2L523.7 116.2L525.7 116.2L527.6 116.2L529.5 116.1L531.5 116.1L533.4 116.1L535.3 116.1L537.3 116.0L539.2 116.0L541.1 116.0L543.1 116.0L545.0 116.0L546.9 116.0L548.9 116.0L550.8 116.0L552.7 116.0L554.7 116.0L556.6 116.0L558.5 116.0L560.5 116.0L562.4 116.0L564.3 116.0L566.3 116.0L568.2 116.0L570.1 116.0L572.1 116.0L574.0 116.0L575.9 116.1L577.9 116.1L579.8 116.1L581.7 116.1L583.7 116.1L585.6 116.1L587.5 116.1L589.5 116.1L591.4 116.1L593.3 116.2L595.3 116.2L597.2 116.2L599.1 116.2L601.1 116.2L603.0 116.2L604.9 116.2L606.9 116.2L608.8 116.2L610.7 116.2L612.7 116.2L614.6 116.2L616.5 116.2L618.5 116.2L620.4 116.2L622.3 116.2L624.3 116.2L626.2 116.2L628.1 116.2L630.1 116.2L632.0 116.2"/><text class="b" x="628" y="98" text-anchor="end">With load shedding</text><text class="a" x="628" y="208" text-anchor="end">Without load shedding</text></svg></figure>
     <div><h2><a href="scada.html">Power grid supervision</a></h2>
-    <p>The PLC recognises the fault, then shows the alarm, the procedure and the estimated cost. It identified all three tested faults correctly.</p>
+    <p>The PLC recognises the fault, then shows the alarm, the procedure and the estimated cost, so the operator can act quickly.</p>
     <p class="outils"><span class="insecable">S7-1500</span>, WinCC, MATLAB/Simulink, Python</p></div>
   </article>
   <article class="projet">
-    <figure class="vue jour"><img src="images/house.webp" width="1600" height="1100" loading="lazy" alt="3D view of the house in Azilal with three solar panels on the roof."></figure>
+    <figure class="vue"><img src="images/house.webp" width="1600" height="1100" loading="lazy" alt="3D model of the house in Azilal with three solar panels on the roof."></figure>
     <div><h2><a href="solar-house.html">Off-grid solar house in Azilal</a></h2>
-    <p>Three panels and a battery power a house without a grid connection all year. Over 20 years, the system costs about 3.5 times less than a diesel generator.</p>
+    <p>Three panels and a battery power a house without a grid connection all year. The sizing was checked against 19 years of weather data.</p>
     <p class="outils">MATLAB/Simulink, PVsyst, SketchUp</p></div>
   </article>
   <article class="projet">
     <figure class="vue"><img src="images/farm-prototype.jpg" width="1090" height="660" loading="lazy" alt="Micro-farm prototype: ESP32 board, sensors, pump and a screen showing the crop and the humidity."></figure>
-    <div><h2><a href="micro-farm.html">A micro-farm that waters itself</a></h2>
+    <div><h2><a href="micro-farm.html">Smart irrigation for a micro-farm</a></h2>
     <p>The board measures the air and the soil, chooses a target for each crop, then adjusts the pump. The prototype works and can be followed on a phone.</p>
     <p class="outils">ESP32, C++, Python, Blynk</p></div>
   </article>
@@ -129,7 +95,7 @@
     <!-- To add an internship or a job, copy this model:
     <li><span class="quand">Dates</span><div><h3>Position, company</h3><p>What I did and what I learned.</p></div></li>
     -->
-    <li><span class="quand">July to August 2026</span><div><h3>Automation internship, Coca-Cola (ECCBC)</h3><p>In Nouaceur, I studied a can line with robotic palletising and designed an <a href="mixing-station.html">automated mixing station</a>.</p></div></li>
+    <li><span class="quand">July to August 2026</span><div><h3>Automation internship, Coca-Cola (ECCBC)</h3><p>In Nouaceur, I studied a can line with robotic palletising and designed an <a href="mixing-station.html">automated mixing station</a> on my own.</p></div></li>
     <li><span class="quand">July to August 2025</span><div><h3>Electrical maintenance internship, Canpack</h3><p>In Nouaceur, I did daily checks and repairs, and took part in a can line conversion. <a href="canpack.html">See my work there</a>.</p></div></li>
     <li><span class="quand">April to May 2024</span><div><h3>Industrial maintenance internship, SI3</h3><p>In Marrakech, I did preventive and corrective maintenance, with work on motors and sensors.</p></div></li>
     <li><span class="quand">Since 2024</span><div><h3>Engineering degree, EMSI Casablanca</h3><p>Electrical engineering and intelligent systems, in progress.</p></div></li>
@@ -140,12 +106,11 @@
 </section>
 </main>
 <footer class="bande sombre contact" id="contact">
-  <h2>A machine to automate or repair?</h2>
-  <p class="intro">I live in Casablanca and I am looking for my first job in automation or industrial maintenance.</p>
+  <h2>Available for a first position</h2>
+  <p class="intro">I live in Casablanca and I am looking for a job in automation or industrial maintenance. I will be glad to present these projects in an interview.</p>
   <div class="boutons"><a class="bouton plein" href="mailto:salahibnahmed7@gmail.com">Send me an email</a><a class="bouton" href="salaheddine-ibnahmed-cv.pdf">View my CV</a><a class="bouton" rel="noopener noreferrer" href="https://www.linkedin.com/in/salaheddine-ibnahmed">View my LinkedIn</a></div>
   <p class="adresse">salahibnahmed7@gmail.com</p>
 </footer>
 <script type="module" src="js/controls.js"></script>
-<script type="module" src="js/mixer.js"></script>
 </body>
 </html>
